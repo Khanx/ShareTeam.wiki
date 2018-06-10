@@ -12,5 +12,5 @@
 |Command|Description|
 |---|---|
 | `/members_team` | Show a list with all the players in your team |
-| `/ct <meesage>` | Send the ___message__ to all the players in your team |
+| `/ct <meesage>` | Send the ___message___ to all the players in your team |
 | `/chat_team` | Enable/disable that all your messages are to the team |
